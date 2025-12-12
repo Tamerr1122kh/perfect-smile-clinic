@@ -6,27 +6,27 @@
 
 @layer base {
   :root {
-    /* Clean, calm orthodontic theme - light and professional */
+    /* Modern, vibrant orthodontic theme - professional and refined */
     --background: 200 40% 98%;
-    --foreground: 210 25% 25%;
+    --foreground: 181 61% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 210 25% 25%;
+    --card-foreground: 181 61% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 210 25% 25%;
+    --popover-foreground: 181 61% 15%;
 
     --primary: 187 65% 45%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 200 30% 94%;
-    --secondary-foreground: 210 25% 30%;
+    --secondary-foreground: 181 55% 18%;
 
     --muted: 200 20% 92%;
-    --muted-foreground: 210 15% 45%;
+    --muted-foreground: 181 35% 35%;
 
     --accent: 187 50% 92%;
-    --accent-foreground: 187 65% 35%;
+    --accent-foreground: 181 65% 22%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
@@ -37,13 +37,23 @@
 
     --radius: 0.75rem;
 
-    /* Custom dental theme colors - fresh and hygienic */
+    /* Custom dental theme colors - modern and vibrant */
     --dental-blue: 187 65% 45%;
     --dental-blue-dark: 187 70% 38%;
     --dental-blue-light: 187 45% 75%;
     --dental-sky: 200 50% 92%;
-    --dental-navy: 210 30% 35%;
-    --dental-gray: 200 15% 55%;
+    --dental-navy: 181 61% 15%;
+    --dental-gray: 181 25% 45%;
+
+    /* Text hierarchy colors */
+    --text-heading: 181 61% 15%;
+    --text-body: 181 45% 22%;
+    --text-muted: 181 30% 40%;
+
+    /* Brand title colors - elegant deep navy/indigo */
+    --brand-primary: 225 45% 25%;
+    --brand-secondary: 225 35% 35%;
+    --brand-accent: 240 40% 45%;
 
     /* Gradient colors for premium background */
     --gradient-start: 200 60% 97%;
@@ -54,11 +64,11 @@
     --glow-secondary: 200 40% 85%;
 
     --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 210 25% 25%;
+    --sidebar-foreground: 181 61% 15%;
     --sidebar-primary: 187 65% 45%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 200 30% 94%;
-    --sidebar-accent-foreground: 210 25% 25%;
+    --sidebar-accent-foreground: 181 55% 18%;
     --sidebar-border: 200 25% 90%;
     --sidebar-ring: 187 65% 45%;
   }
@@ -126,14 +136,36 @@
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(187 55% 55%) 100%);
+    background: linear-gradient(135deg, hsl(var(--brand-primary)) 0%, hsl(var(--brand-accent)) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
+  /* Brand text styles */
+  .text-brand {
+    color: hsl(var(--brand-primary));
+  }
+
+  .text-brand-secondary {
+    color: hsl(var(--brand-secondary));
+  }
+
+  /* Modern text hierarchy */
+  .text-heading {
+    color: hsl(var(--text-heading));
+  }
+
+  .text-body {
+    color: hsl(var(--text-body));
+  }
+
+  .text-subtle {
+    color: hsl(var(--text-muted));
+  }
+
   .glow-text {
-    text-shadow: 0 0 30px hsl(var(--primary) / 0.25);
+    text-shadow: 0 0 30px hsl(var(--brand-primary) / 0.25);
   }
 
   .glow-box {
@@ -494,7 +526,7 @@
     left: 0;
     width: 0;
     height: 2px;
-    background: linear-gradient(90deg, hsl(var(--primary)), hsl(199 89% 70%));
+    background: linear-gradient(90deg, hsl(var(--primary)), hsl(181 50% 40%));
     transition: width 0.3s ease;
   }
 

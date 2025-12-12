@@ -65,9 +65,10 @@ const AboutSection = () => {
                 About the Doctor
               </span>
               
-              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
+              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-2">
                 Meet <span className="text-gradient">Dr. Rami Zarzour</span>
               </h2>
+              <p className="text-lg text-muted-foreground mb-6">(Orthodontist)</p>
               
               <p className="text-muted-foreground mb-6 leading-relaxed">
                 Dr. Rami Zarzour is an experienced dentist specializing in cosmetic and restorative dentistry. 

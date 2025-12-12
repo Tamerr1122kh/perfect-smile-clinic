@@ -11,7 +11,7 @@ const BookingSection = () => {
   const [treatment, setTreatment] = useState("");
 
   const today = new Date().toISOString().split('T')[0];
-  const WEB3FORMS_ACCESS_KEY = "2d5caba9-a35b-4efa-b598-e42b2c8a17fa";
+  const WEB3FORMS_ACCESS_KEY = "0960dc47-0fbb-41b1-9f8a-ab5cfb9737b7";
 
   const treatments = [
     "Dental Cleaning & Polishing",
@@ -91,7 +91,7 @@ Treatment Requested: ${treatment}
               Book Now
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              Schedule Your <span className="text-primary">Appointment</span>
+              Schedule Your <span className="text-gradient">Appointment</span>
             </h2>
             <p className="text-muted-foreground mb-8">
               Take the first step towards a healthier, brighter smile. Book your appointment today 

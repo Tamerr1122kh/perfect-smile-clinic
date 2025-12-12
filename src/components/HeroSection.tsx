@@ -42,7 +42,7 @@ const HeroSection = () => {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 animate-fade-in-up animation-delay-100">
               <span className="font-script text-5xl md:text-6xl lg:text-7xl text-gradient glow-text">Perfect Smile</span>
               <br />
-              <span className="text-primary">Dental Clinic</span>
+              <span className="text-brand-secondary">Dental Clinic</span>
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl mx-auto lg:mx-0 animate-fade-in-up animation-delay-200 leading-relaxed">
