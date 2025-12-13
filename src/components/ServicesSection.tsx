@@ -13,9 +13,9 @@ import ScrollAnimationWrapper from "./ScrollAnimationWrapper";
 const ServicesSection = () => {
   const services = [
     {
-      icon: Sparkles,
-      title: "Dental Cleaning & Polishing",
-      description: "Professional cleaning to remove plaque, tartar, and stains for a healthier smile.",
+      icon: Settings,
+      title: "Braces & Orthodontics",
+      description: "Straighten your teeth with modern braces or clear aligners.",
     },
     {
       icon: Smile,
@@ -23,13 +23,14 @@ const ServicesSection = () => {
       description: "Advanced whitening treatments to brighten your smile by several shades.",
     },
     {
-      icon: Settings,
-      title: "Braces & Orthodontics",
-      description: "Straighten your teeth with modern braces or clear aligners.",
+      icon: Sparkles,
+      title: "Dental Cleaning & Polishing",
+      description: "Professional cleaning to remove plaque, tartar, and stains for a healthier smile.",
     },
     {
       icon: CircleDot,
       title: "Dental Implants",
+      specialist: "(Surgeon Specialist)",
       description: "Permanent tooth replacement solutions that look and feel natural.",
     },
     {
@@ -45,11 +46,13 @@ const ServicesSection = () => {
     {
       icon: Heart,
       title: "Root Canal Treatment",
+      specialist: "(Endodontic Specialist)",
       description: "Pain-free root canal therapy to save infected teeth.",
     },
     {
       icon: Baby,
       title: "Pediatric Dentistry",
+      specialist: "(Pediatric Specialist)",
       description: "Gentle dental care specially designed for children.",
     },
   ];
@@ -88,9 +91,12 @@ const ServicesSection = () => {
                 <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-all duration-500 group-hover:scale-110">
                   <service.icon className="w-7 h-7 text-primary transition-transform duration-300 group-hover:scale-110" />
                 </div>
-                <h3 className="font-semibold text-foreground mb-2 group-hover:text-primary transition-colors duration-300">
+                <h3 className="font-semibold text-foreground mb-1 group-hover:text-primary transition-colors duration-300">
                   {service.title}
                 </h3>
+                {service.specialist && (
+                  <p className="text-xs text-primary mb-2">{service.specialist}</p>
+                )}
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   {service.description}
                 </p>

@@ -6,6 +6,7 @@ const AboutSection = () => {
     {
       icon: GraduationCap,
       title: "Doctor of Dental Surgery",
+      subtitle: "(Orthodontic Specialist)",
       description: "Advanced degree in dental medicine",
     },
     {
@@ -68,7 +69,7 @@ const AboutSection = () => {
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-2">
                 Meet <span className="text-gradient">Dr. Rami Zarzour</span>
               </h2>
-              <p className="text-lg text-muted-foreground mb-6">(Orthodontist)</p>
+              <p className="text-lg text-muted-foreground mb-6">(Experienced Orthodontist)</p>
               
               <p className="text-muted-foreground mb-6 leading-relaxed">
                 Dr. Rami Zarzour is an experienced dentist specializing in cosmetic and restorative dentistry. 
@@ -92,7 +93,8 @@ const AboutSection = () => {
                     style={{ transitionDelay: `${index * 100}ms` }}
                   >
                     <qual.icon className="w-8 h-8 text-primary mb-3 group-hover:scale-110 transition-transform duration-300" />
-                    <h3 className="font-semibold text-foreground text-sm mb-1">{qual.title}</h3>
+                    <h3 className="font-semibold text-foreground text-sm mb-0.5">{qual.title}</h3>
+                    {qual.subtitle && <p className="text-xs text-primary mb-1">{qual.subtitle}</p>}
                     <p className="text-xs text-muted-foreground">{qual.description}</p>
                   </div>
                 ))}

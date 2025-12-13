@@ -14,21 +14,26 @@ const HeroSection = () => {
 
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden">
-      {/* Background image covering 70% from the right */}
+      {/* Background image on the right */}
       <div 
-        className="absolute top-0 right-0 w-[70%] h-full z-0"
+        className="absolute top-0 right-0 w-[60%] h-full"
         style={{
           backgroundImage: `url('/clinic-hero-new.jpg')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
-      >
-        {/* Gradient overlay for smooth blend with left content */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[hsl(200_60%_98%)] via-[hsl(200_60%_98%/0.7)] to-transparent" />
-      </div>
+      />
 
-      {/* Left side gradient background */}
-      <div className="absolute top-0 left-0 w-[50%] h-full bg-gradient-to-r from-[hsl(200_60%_98%)] to-[hsl(185_45%_96%/0.9)] z-0" />
+      {/* Left side solid background for text */}
+      <div className="absolute top-0 left-0 w-[45%] h-full bg-[hsl(200_60%_98%)]" />
+      
+      {/* Professional blend transition */}
+      <div 
+        className="absolute top-0 left-[45%] w-[15%] h-full"
+        style={{
+          background: 'linear-gradient(to right, hsl(200 60% 98%) 0%, hsl(200 60% 98% / 0.85) 25%, hsl(200 60% 98% / 0.5) 50%, hsl(200 60% 98% / 0.15) 75%, transparent 100%)',
+        }}
+      />
 
       <div className="container-custom relative z-10 pt-24 pb-16">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center px-4 md:px-8">
@@ -40,9 +45,9 @@ const HeroSection = () => {
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 animate-fade-in-up animation-delay-100">
-              <span className="font-script text-5xl md:text-6xl lg:text-7xl text-gradient glow-text">Perfect Smile</span>
+              <span className="font-script text-5xl md:text-6xl lg:text-7xl text-gradient glow-text pr-4">Perfect Smile</span>
               <br />
-              <span className="text-brand-secondary">Dental Clinic</span>
+              <span className="text-brand-secondary text-2xl md:text-3xl lg:text-4xl">Dental Clinic</span>
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl mx-auto lg:mx-0 animate-fade-in-up animation-delay-200 leading-relaxed">

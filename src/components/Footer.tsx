@@ -1,4 +1,4 @@
-import { Facebook, Instagram, Twitter, Linkedin } from "lucide-react";
+import { Instagram, Linkedin } from "lucide-react";
 
 const Footer = () => {
   const quickLinks = [
@@ -18,9 +18,7 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { icon: Facebook, href: "#", label: "Facebook" },
     { icon: Instagram, href: "https://www.instagram.com/perfect_smile961?igsh=dmhkNWx0MTBwcWFr", label: "Instagram" },
-    { icon: Twitter, href: "#", label: "Twitter" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/rami-zarzour-29b01a4a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app", label: "LinkedIn" },
   ];
 
@@ -42,18 +40,9 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 mb-12">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-16 h-16 rounded-full overflow-hidden shadow-lg ring-2 ring-primary/20 flex-shrink-0">
-                <img 
-                  src="/logo.png" 
-                  alt="Perfect Smile Dental Clinic" 
-                  className="w-full h-full object-cover scale-150"
-                />
-              </div>
-              <div>
-                <p className="font-script text-2xl text-foreground">Perfect Smile</p>
-                <p className="text-xs text-muted-foreground tracking-wide">DENTAL CLINIC</p>
-              </div>
+            <div className="mb-4">
+              <p className="font-script text-2xl text-foreground">Perfect Smile</p>
+              <p className="text-xs text-muted-foreground tracking-wide">DENTAL CLINIC</p>
             </div>
             <p className="text-muted-foreground text-sm mb-6 leading-relaxed">
               Your trusted partner for dental care and a brighter smile. Quality dental services with a gentle touch.
@@ -111,8 +100,8 @@ const Footer = () => {
             <h4 className="font-semibold text-lg mb-4 text-foreground">Contact Info</h4>
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li>
-                <a href="tel:+96179072123" className="hover:text-primary transition-colors">
-                  +961 79 072 123
+                <a href="https://wa.me/96179072123" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  +961 79 072 123 (WhatsApp)
                 </a>
               </li>
               <li>

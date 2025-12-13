@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Phone } from "lucide-react";
+import { Menu, X, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Header = () => {
@@ -39,14 +39,19 @@ const Header = () => {
       <div className="container-custom">
         <div className="flex items-center justify-between h-16 md:h-20 px-4 md:px-8">
           {/* Logo */}
-          <a href="#" className="flex items-center group">
-            <div className="flex-shrink-0 group-hover:scale-105 transition-all duration-300">
-              <img 
-                src="/logo-transparent.png" 
-                alt="Perfect Smile Dental Clinic" 
-                className="h-14 md:h-20 w-auto object-contain"
-              />
-            </div>
+          <a href="#" className={`flex items-center group transition-all duration-500 ${
+            isScrolled ? '' : 'mt-16 md:mt-20'
+          }`}>
+            <img 
+              src="/header-logo.png" 
+              alt="Perfect Smile Dental Clinic" 
+              className={`w-auto object-contain transition-all duration-500 ${
+                isScrolled 
+                  ? 'h-12 md:h-14' 
+                  : 'h-32 md:h-40 lg:h-48'
+              }`}
+              style={{ background: 'transparent' }}
+            />
           </a>
 
           {/* Desktop Navigation */}
@@ -64,8 +69,8 @@ const Header = () => {
 
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center gap-3">
-            <a href="tel:+96179072123" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
-              <Phone className="w-4 h-4" />
+            <a href="https://wa.me/96179072123" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+              <MessageCircle className="w-4 h-4" />
               <span className="hidden lg:inline">+961 79 072 123</span>
             </a>
             <Button onClick={() => scrollToSection("#booking")} size="sm" className="shine-effect">

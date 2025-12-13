@@ -5,10 +5,10 @@ import ScrollAnimationWrapper from "./ScrollAnimationWrapper";
 const ContactSection = () => {
   const contactInfo = [
     {
-      icon: Phone,
-      label: "Phone",
+      icon: MessageCircle,
+      label: "WhatsApp",
       value: "+961 79 072 123",
-      href: "tel:+96179072123",
+      href: "https://wa.me/96179072123",
     },
     {
       icon: Mail,
@@ -17,10 +17,10 @@ const ContactSection = () => {
       href: "mailto:Perfectsmile961@gmail.com",
     },
     {
-      icon: MessageCircle,
-      label: "WhatsApp",
-      value: "+961 76886777",
-      href: "https://wa.me/96176886777",
+      icon: Phone,
+      label: "Phone",
+      value: "+961 76 886 777",
+      href: "tel:+96176886777",
     },
     {
       icon: MapPin,
@@ -115,7 +115,7 @@ const ContactSection = () => {
                 variant="whatsapp"
                 size="lg"
                 className="w-full shine-effect"
-                onClick={() => window.open("https://wa.me/96176886777", "_blank")}
+                onClick={() => window.open("https://wa.me/96179072123", "_blank")}
               >
                 <MessageCircle className="w-5 h-5" />
                 Chat with Us on WhatsApp
